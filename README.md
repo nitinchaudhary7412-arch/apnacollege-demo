@@ -1,3 +1,3 @@
 # apnacollege-demo
 This is my first git Repository
-Author -Nitin chaudhary
+Author -Nitin Chaudhary
